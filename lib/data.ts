@@ -26,3 +26,4 @@ export const suggestedPrompts: string[] = [
   "JavaScript error: 'undefined is not a function'",
   "What does 'segmentation fault' mean?",
 ];
+// recheck this
