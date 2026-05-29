@@ -27,3 +27,4 @@ export const suggestedPrompts: string[] = [
   "What does 'segmentation fault' mean?",
 ];
 // recheck this
+// not sure why
