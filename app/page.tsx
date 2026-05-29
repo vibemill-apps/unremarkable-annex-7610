@@ -83,7 +83,7 @@ export default function Page() {
   return (
     <div className="flex flex-col h-screen bg-gradient-to-b from-slate-900 to-slate-800 text-white">
       {/* Header */}
-      <header className="flex items-center gap-3 px-5 py-4 border-b border-slate-700 bg-slate-900/80 backdrop-blur-sm">
+      <header className="flex items-center gap-4 px-5 py-4 border-b border-slate-700 bg-slate-900/80 backdrop-blur-sm">
         <div className="w-10 h-10 rounded-full bg-emerald-500 flex items-center justify-center text-xl font-bold shadow-lg">
           🐛
         </div>
